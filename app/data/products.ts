@@ -8,6 +8,7 @@ export interface Product {
   accent: string;
   description: string;
   specs: string[];
+  image: string;
 }
 
 export const products: Product[] = [
@@ -22,6 +23,7 @@ export const products: Product[] = [
     description:
       "A lightweight daily trainer with a springy foam midsole and a breathable knit upper designed for daily road miles.",
     specs: ["Knit upper", "Foam midsole", "320g per shoe", "Unisex sizing"],
+    image: "/images/wave-runner.png",
   },
   {
     id: "trail-blazer",
@@ -39,6 +41,7 @@ export const products: Product[] = [
       "Rock plate",
       "355g per shoe",
     ],
+    image: "/images/trail-blazer.png",
   },
   {
     id: "pulse-buds",
@@ -56,6 +59,7 @@ export const products: Product[] = [
       "USB-C fast charge",
       "IPX4 sweatproof",
     ],
+    image: "/images/pulse-buds.png",
   },
   {
     id: "echo-speaker",
@@ -73,6 +77,7 @@ export const products: Product[] = [
       "IP67 waterproof",
       "Bluetooth 5.3",
     ],
+    image: "/images/echo-speaker.png",
   },
   {
     id: "time-keeper",
@@ -90,6 +95,7 @@ export const products: Product[] = [
       "7-day battery",
       "5ATM water resistance",
     ],
+    image: "/images/time-keeper.png",
   },
   {
     id: "focus-band",
@@ -107,6 +113,7 @@ export const products: Product[] = [
       "Ultra-light 18g",
       "iOS & Android sync",
     ],
+    image: "/images/focus-band.png",
   },
   {
     id: "power-brick",
@@ -124,6 +131,7 @@ export const products: Product[] = [
       "Dual USB-C + USB-A",
       "LED charge indicator",
     ],
+    image: "/images/power-brick.png",
   },
   {
     id: "clip-cam",
@@ -141,6 +149,7 @@ export const products: Product[] = [
       "Magnetic mount",
       "Waterproof to 10m",
     ],
+    image: "/images/clip-cam.png",
   },
 ];
 
