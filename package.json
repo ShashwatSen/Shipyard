@@ -1,7 +1,23 @@
 {
   "name": "shipyard",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
+  "description": "ShipYard stocks the gear that keeps up with you, from trail shoes to pocket cameras",
+  "keywords": [
+    "next",
+    "typescript",
+    "javascript"
+  ],
+  "homepage": "https://github.com/ShashwatSen/Shipyard#readme",
+  "bugs": {
+    "url": "https://github.com/ShashwatSen/Shipyard/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShashwatSen/Shipyard.git"
+  },
+  "license": "Apache-2.0",
+  "author": "ShashwatSen",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
